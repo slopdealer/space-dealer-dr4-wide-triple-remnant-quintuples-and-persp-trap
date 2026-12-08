@@ -1,0 +1,71 @@
+{
+  "study_id": "AS-047",
+  "generated_utc": "2026-12-08T16:17:02.485342+00:00",
+  "files": [
+    {
+      "path": ".zenodo.json",
+      "bytes": 4950,
+      "sha256": "42dd0b6413bb56f57e29327838f5efdeccbb0ee8baf38691d09fc9b18c35c649"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 896,
+      "sha256": "8e00c739c452e512759ba9be63a897bac50add151b5206e7ce024f59463cddf3"
+    },
+    {
+      "path": "figures/fig1_1319279645410447744_pm_snap_and_mass.png",
+      "bytes": 184703,
+      "sha256": "b5c9e70a7ddb1dda3506392a8cd420293f8658ca44d38afd23df5f4b2fa676fd"
+    },
+    {
+      "path": "figures/fig2_eggr199_perspective_accel_kill.png",
+      "bytes": 94140,
+      "sha256": "5a9c768ec39db3060c1347b32ef2b0c8d6edd667cfe1b64cfefd68a6cfa5244a"
+    },
+    {
+      "path": "figures/fig5_ell_468236411197419648.png",
+      "bytes": 160627,
+      "sha256": "b3a4f09cffe333d60fb76ecd0e3837cbb85384cd610499a6653ad55eab443641"
+    },
+    {
+      "path": "figures/fig6_ell_5935947619801918848.png",
+      "bytes": 142067,
+      "sha256": "9e6bc9f60f2e3066d27d880dd40564a56f05908b7e159f33e7b02c3a1fefcc0d"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1137,
+      "sha256": "9c338479c4bfb7c9fe5cdd569fc7e3818925b00e4d4d066cb7931078d49778ae"
+    },
+    {
+      "path": "README.md",
+      "bytes": 7976,
+      "sha256": "575568ee144243e812bc91d65fff76ea61d79f5edf5b46d43605b1cfdab30d28"
+    },
+    {
+      "path": "tables/track1_dark_compact_remnants.csv",
+      "bytes": 2044,
+      "sha256": "d5f5d7c25c8ce49dac4b242e6a5b2f605199bfee50a56c69cae599cb7ab42bc4"
+    },
+    {
+      "path": "tables/track2_hierarchical_quintuples.csv",
+      "bytes": 2095,
+      "sha256": "8a9bea16e4a8ab979825449b6c9c8d625aed0a320874e1b732a9ee0ee9ba1203"
+    },
+    {
+      "path": "tables/track3_perspective_accel_audit.csv",
+      "bytes": 635,
+      "sha256": "e48fda1d4b2958c6fbcafa6ca750767d6f26938cbf836edc6ebc657c9f224cf2"
+    },
+    {
+      "path": "tables/track4_ellipsoidal_and_dippers.csv",
+      "bytes": 1848,
+      "sha256": "1018727291f8becf16974fd2477d06191d14c5e0d86643a2375af12437a2530d"
+    },
+    {
+      "path": "verify_as047.py",
+      "bytes": 7270,
+      "sha256": "333f142a031a6b4c229aee080d5c760dbef8ec8ad1eaaed5a7a03725497778f9"
+    }
+  ]
+}

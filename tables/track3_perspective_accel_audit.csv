@@ -1,0 +1,3 @@
+sample,source_id,name,plx_mas,pm_mas_yr,v_tan_kms,rv_dr4,period_d,inclination_deg,omega_deg,pa_pm_mod180_deg,delta_pa_deg,a0_mas,sig,eff,p_exo_hrd,verdict
+RV_NULL_ORBITAL_N9,1711005951573009792,EGGR 199 / WD 1756+827 / Gaia-ASOI-02222,61.134,3612.56,280.1,NULL,1895.64,89.84,154.97,156.56,1.59,0.667,8.42,0.157,0.781,REFUTED_PERSP_ACCEL_ARTIFACT (joint p=4.9e-5; 94.4% baseline; omega=180.4 deg)
+RV_PRESENT_CONTROL_N37,2183807118443409536,Control aligned hit (1/37 = 2.7% vs 2.9% isotropic),61.6,1930.0,149.0,PRESENT,1108.0,84.02,0.0,0.0,4.47,17.203,805.2,0.47,0.0,TRUE_STELLAR_BINARY_CONTROL (isotropic rate 2.7% vs 2.9% expected)

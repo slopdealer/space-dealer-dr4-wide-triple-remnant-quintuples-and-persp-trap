@@ -1,0 +1,36 @@
+{
+  "title": "Wide-Triple-Anchored Dark Compact Remnant Gaia DR4 1319279645410447744 (2.13-2.32 M_sun), All-Sky Discovery of Uncatalogued Five-Star Hierarchical Quintuples via nss_multiplicity, Achromatic Slow Dippers, and the Perspective-Acceleration Fake-Planet Trap on Gaia-ASOI-02222 (AS-047)",
+  "upload_type": "dataset",
+  "description": "Open-data publication archive for Space Dealer Astronomy Study AS-047 (Slop Dealer Research Institute, Perth, WA, Australia). Delivers four independently audited all-sky Gaia DR4 discovery and pipeline-vetting tracks with zero overlap against the Space Dealer AS-001 to AS-046 registry and live gaiadr4.bh_two_body_orbit. Track 1 discovers that the uncatalogued high-latitude (b = +45.6 deg) K0V main-sequence star Gaia DR4 1319279645410447744 (G = 16.86, Teff = 5182 K, Pan-STARRS1 g-r = +0.546, SIMBAD empty, zero DR3 NSS) hosting a P = 1715.71 +/- 65.06 d, e = 0.489, a0 = 2.075 +/- 0.083 mas (24.9 sigma, eff = 0.323, flags = 0) astrometric dark companion undergoes a 1.58 mas/yr Gaia DR3-to-DR4 barycentric proper-motion snap directly onto its 6.912-arcsec (10,168 AU) solar-type neighbor Gaia DR4 1319279645410447616 (G = 14.29, plx = 0.6797 +/- 0.0101 mas, SNR = 67.4, d = 1471 +/- 22 pc, RV = -28.32 km/s) to within Delta_pm = 0.133 mas/yr (Delta_v_tan = 0.93 km/s), with matching parallax (0.74 sigma), matching metallicity ([M/H] = -0.211 vs -0.202, Delta = 0.009 dex), and coeval FLAME age (7.23 vs 6.84 Gyr; astrometric P_chance = 1.29e-5). Component A itself exhibits a 5.97 sigma non-tidal JerkColour acceleration (50,000x above B's tidal pull), making the system a coeval 7.0 Gyr quadruple ((Aa+Ab)+(Ba+Bb)) whose distance-anchored dark companion mass is m_Bb = 2.27-2.32 M_sun (2.134 [1.866, 2.466] M_sun in gaiadr4.nss_masses; 1.88-1.92 M_sun even at DR3 parallax), ruling out any single or equal-mass binary main-sequence companion by >5x in flux and isolating a massive TOV-limit neutron star / lower-mass-gap black hole (or rare double massive ONe white dwarf) with ultra-low natal kick. Track 1 also catalogs four brand-new DR4 AstroSpectroSB1 giant dark-companion candidates (m2 = 1.91-2.62 M_sun, DR3-to-DR4 parallax verified) and demonstrates a RUWE null-wobble veto refuting high-f(M) detached SB1 impostors 4035346388558327680 and 5332434930069524992. Track 2 sweeps all 16,527 unique gaiadr4.nss_multiple_orbits triples through gaiadr4.nss_multiplicity (2,185 linked systems, 47 bound-range N >= 5 cores, 0/500 CRF quasar null control), blindly recovering SDSS J023012.18-010106.8 at Rank 7 (adding an independent [M/H] = +0.343 vs +0.342 chemical lock), discovering four clean uncatalogued WDS-absent five-star hierarchical quintuples (CD-37 7471 at 158.8 pc, Gaia DR4 2561692802287359616+2561692806582726912 at 110.9 pc, all-M-dwarf quintuple 1619285894174180736+1619285894174180864 at 74.0 pc, and super-metal-rich UCAC4 522-045436 at 92.1 pc; P_chance = 2.0e-7 to 7.2e-7), reporting a 0/35 non-cluster null result for 5-120 arcsec outer-shell septuple/octuple promotions, documenting eccentric 2:1 harmonic and wing cross-talk traps, and identifying four uncatalogued +0.13 mag eclipse dips in 66-month photometry of WDS 21179+2630 B. Track 3 audits all high-proper-motion (mu > 500 mas/yr, plx > 20 mas, P > 800 d) DR4 Orbital solutions (N = 46), proving that official Gaia-ASOI-02222 white-dwarf exoplanet candidate EGGR 199 (1711005951573009792, mu = 3612.6 mas/yr, v_tan = 280 km/s, RV = NULL) is an uncorrected perspective-acceleration artifact (i = 89.84 deg, Omega aligned within 1.59 deg of proper motion, P = 1895.6 d = 94.4% baseline, joint p = 4.9e-5), while confirming RV-present controls (1/37 = 2.7% vs 2.9% isotropic) and nss_acceleration_astro (0/30 at dPA < 5 deg) are unaffected. Track 4 catalogs six uncatalogued P/2-locked high-f(M) ellipsoidal binaries (R^2 = 0.83-0.97) and two uncatalogued high-latitude slow near-achromatic dippers (6425134048180444672: single 300-day +2.51 mag dip; 6728764699590514176: recurrent +2.24 mag dips) plus Lupus/Sco-Cen YSO occultation dipper 6035116387398030592 after stripping three Algol EBs and ASTEP V-1451. Full paper: https://slopdealer.com/research/papers/as-047/",
+  "creators": [
+    {
+      "name": "Russell, Sean",
+      "affiliation": "Space Dealer, Slop Dealer Research Institute (Perth, WA, Australia)"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Gaia DR4",
+    "neutron stars",
+    "lower mass gap",
+    "black holes",
+    "wide triples",
+    "hierarchical quintuples",
+    "nss_multiplicity",
+    "nss_multiple_orbits",
+    "perspective acceleration",
+    "Gaia-ASOI-02222",
+    "EGGR 199",
+    "ellipsoidal binaries",
+    "achromatic dippers",
+    "open data",
+    "Space Dealer"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://slopdealer.com/research/papers/as-047/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

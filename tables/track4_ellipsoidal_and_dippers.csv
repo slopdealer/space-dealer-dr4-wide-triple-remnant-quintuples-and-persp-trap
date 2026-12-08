@@ -1,0 +1,10 @@
+class,source_id,j2000,g_mag,bp_rp,period_or_span_d,f_m_or_dip_mag,r2_or_color_shift,simbad,vsx,notes
+ELL_HIGH_FM,468236411197419648,03 01 03.99 +65 06 29.2,12.95,,37.2627 d,f(M)=1.626 (m2>=5.02),R2=0.967 (P/2 lock),NONE,NONE,Uncatalogued B-star/compact ELL lock; 5.9 mmag RMS
+ELL_HIGH_FM,5935947619801918848,17 00 30.76 -52 41 11.9,12.53,,41.2307 d,f(M)=1.447 (m2>=2.63),R2=0.955 (P/2 lock),NONE,NONE,Uncatalogued 0.29 mag ELL lock
+ELL_HIGH_FM,1823062679147773312,19 58 45.29 +19 26 15.5,13.99,,67.0860 d,f(M)=0.729 (m2>=1.79),R2=0.903 (P/2 lock),NONE,NONE,Uncatalogued 0.24 mag ELL lock
+ELL_HIGH_FM,3048004050778213504,07 18 06.79 -09 30 14.8,12.3,,15.3859 d,f(M)=1.562 (m2>=3.60),R2=0.887 (P/2 lock),NONE,NONE,Uncatalogued ELL lock; ZTF DR23 confirmed
+ELL_HIGH_FM,5874632597976076928,15 05 10.96 -61 44 35.8,11.54,,51.7155 d,f(M)=2.732 (m2>=6.49),R2=0.886 (P/2 lock),NONE,NONE,Uncatalogued massive ELL lock; 4.2 mmag RMS
+ELL_HIGH_FM,5902519580074474624,15 12 05.78 -48 28 56.6,13.37,,21.7680 d,f(M)=1.359 (m2>=2.62),R2=0.829 (P/2 lock),NONE,NONE,Uncatalogued 0.40 mag ELL lock
+SLOW_ACHROMATIC_DIPPER,6425134048180444672,20 58 14.43 -66 30 56.4,17.49,0.16,300 d single dip,+2.512 mag (13 pts),d(BP-RP)=+0.139,NONE,NONE,"High latitude b=-37.2 deg, nbr5=0, RUWE=0.99; flat before (41 pts) & after (63 pts); not in nss_two_body_orbit"
+SLOW_ACHROMATIC_DIPPER,6728764699590514176,18 40 41.38 -39 51 54.0,16.52,0.95,2 episodes (~1050 d),+2.238 mag (7 pts),d(BP-RP)=+0.198,NONE,NONE,"b=-15.1 deg, nbr5=0, RUWE=1.00; returns to exact 16.47 baseline; not in nss_two_body_orbit"
+YSO_OCCULTATION_DIPPER,6035116387398030592,16 05 44.03 -34 37 59.4,12.66,1.70,>=12 d single dip,+1.756 mag (6 pts),d(BP-RP)=+0.499,UCAC4 277-083970 (Y*?),NONE,"Lupus/Sco-Cen member (d=193 pc, 16 comoving neighbors within 1 deg); flat before (11 pts) & after (49 pts)"
