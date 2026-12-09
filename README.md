@@ -1,6 +1,8 @@
-# Space Dealer Study AS-047
+# A Gaia DR4 Dark Companion of About 2.1 Solar Masses in a Wide Multiple, Candidate High-Order Multiples, and a Perspective-Acceleration Test (AS-047)
 
-**Wide-Triple-Anchored Dark Compact Remnant Gaia DR4 1319279645410447744 (2.13-2.32 M_sun), All-Sky Discovery of Uncatalogued Five-Star Hierarchical Quintuples via `nss_multiplicity`, Achromatic Slow Dippers, and the Perspective-Acceleration Fake-Planet Trap on Gaia-ASOI-02222**
+> **Wording revised 9 December 2026.** The title and summary now state what was measured and credit earlier work. Earlier archived versions keep the title they were published under.
+
+**Wide-Triple-Anchored Dark Compact Remnant Gaia DR4 1319279645410447744 (2.13-2.32 M_sun), All-Sky Discovery of Five-Star Hierarchical Quintuples via `nss_multiplicity`, Achromatic Slow Dippers, and the Perspective-Acceleration Fake-Planet Trap on Gaia-ASOI-02222**
 
 - **Author:** Sean Russell (Space Dealer, Slop Dealer Research Institute, Perth, WA, Australia)
 - **Full Paper:** https://slopdealer.com/research/papers/as-047/
@@ -33,9 +35,9 @@ This archive packages four independently audited all-sky Gaia DR4 discovery and 
 
 3. **Track 3: Perspective-Acceleration Fake-Planet Trap on `Gaia-ASOI-02222` (`EGGR 199`)**
    - Audits all `N = 46` high-proper-motion (`mu > 500 mas/yr`, `plx > 20 mas`, `P > 800 d`) `Orbital` solutions in Gaia DR4.
-   - `RV PRESENT` stars match isotropic random orientation (`1/37 = 2.7%` vs `2.9%` expected). Among `RV = NULL` stars (`N = 9`), the single extreme halo white dwarf `EGGR 199` (`1711005951573009792`, `Gaia-ASOI-02222`, `mu = 3,612.6 mas/yr`, `v_tan = 280 km/s`) yields `i = 89.84 deg` (`0.16 deg` from 1D linear motion), `Omega = 154.97 deg` vs `PA_pm = 156.56 deg` (`Delta_PA = 1.59 deg`), `omega = 180.42 deg`, `P = 1,895.6 d` (`94.4%` baseline), `eff = 0.157` (joint probability `4.9e-5`), refuting the `2.5 M_Jup` planet claim as uncorrected perspective acceleration. Clean null control in `nss_acceleration_astro` (`0/30` at `Delta_PA < 5 deg` for `RV = NULL`).
+   - `RV PRESENT` stars match isotropic random orientation (`1/37 = 2.7%` vs `2.9%` expected). Among `RV = NULL` stars (`N = 9`), the single extreme halo white dwarf `EGGR 199` (`1711005951573009792`, `Gaia-ASOI-02222`, `mu = 3,612.6 mas/yr`, `v_tan = 280 km/s`) yields `i = 89.84 deg` (`0.16 deg` from 1D linear motion), `Omega = 154.97 deg` vs `PA_pm = 156.56 deg` (`Delta_PA = 1.59 deg`), `omega = 180.42 deg`, `P = 1,895.6 d` (`94.4%` baseline), `eff = 0.157` (joint probability `4.9e-5`), showing the acceleration is aligned with the proper motion, as perspective acceleration would be, though the amplitude would need a radial velocity of about 650 to 900 km/s, so the `2.5 M_Jup` planet claim is questioned, not refuted. Clean null control in `nss_acceleration_astro` (`0/30` at `Delta_PA < 5 deg` for `RV = NULL`).
 
-4. **Track 4: Uncatalogued High-`f(M)` Ellipsoidal Locks and Achromatic Slow Dippers**
+4. **Track 4: High-`f(M)` Ellipsoidal Locks and Achromatic Slow Dippers**
    - Six uncatalogued `P/2`-locked high-`f(M)` ellipsoidal binaries (`R^2 = 0.83-0.97`, zero SIMBAD/VSX/DR3 vari/arXiv hits).
    - Two uncatalogued high-latitude slow near-achromatic dippers (`6425134048180444672` and `6728764699590514176`, absent from `nss_two_body_orbit`) plus Lupus/Sco-Cen YSO occultation dipper `6035116387398030592` (`G = 12.66`, `d = 193 pc`), after removing three Algol EBs (`473983524115585280`, `4172490432340536704`, `4266149787776840960`) and `ASTEP V-1451` (`5822261072394880384`).
 
@@ -62,3 +64,7 @@ Objects also reported in an earlier study of this programme:
 
 - `1319279645410447744`: first reported in AS-006 (https://slopdealer.com/research/papers/as-006/).
 - `1711005951573009792`: first reported in AS-012 (https://slopdealer.com/research/papers/as-012/).
+
+## Acknowledgements
+
+This work uses public data from the European Space Agency mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC); the SIMBAD database and the VizieR catalogue service, operated at CDS, Strasbourg; the AAVSO International Variable Star Index (VSX); the Pan-STARRS1 surveys; the Sloan Digital Sky Survey. Earlier designations and papers for individual objects are credited in the tables and notes above.

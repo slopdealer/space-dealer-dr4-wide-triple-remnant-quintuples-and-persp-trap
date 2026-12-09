@@ -4,13 +4,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 4914,
-      "sha256": "852e6bb511893dcfbf296e3a6cb3c565bdb62ccd47faf3328549049f7e70e521"
+      "bytes": 4770,
+      "sha256": "046ead4587c05693280616685b7e4a9d1af6a89f5799ae61a4f19b8940d07c81"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 883,
-      "sha256": "294a41f86f9c5b2beb9ccde2070a0ac30faa7f637ac89dbec227eaa6782f441b"
+      "bytes": 749,
+      "sha256": "48a154082c7226bd4423434003c995ff246c535825050bc8ccd4e9d704bf4d69"
     },
     {
       "path": "figures/fig1_1319279645410447744_pm_snap_and_mass.png",
@@ -39,8 +39,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 8908,
-      "sha256": "8c96a595280bd1e32e8a56d4dc39c619e8a8fd7495904c22b6ee92fef6cb1c45"
+      "bytes": 9795,
+      "sha256": "da32b3957e3be79b8012406f2bf734539bee3dfebb7b59f355992d916475565c"
     },
     {
       "path": "tables/track1_dark_compact_remnants.csv",
