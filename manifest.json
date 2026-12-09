@@ -4,13 +4,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 4770,
-      "sha256": "046ead4587c05693280616685b7e4a9d1af6a89f5799ae61a4f19b8940d07c81"
+      "bytes": 1901,
+      "sha256": "b7501f226012149a562f816c36dda38188db7b8a830735c9d5ebce55aadcc821"
     },
     {
       "path": "CITATION.cff",
       "bytes": 749,
-      "sha256": "48a154082c7226bd4423434003c995ff246c535825050bc8ccd4e9d704bf4d69"
+      "sha256": "c0a36d704c325bf2bf95b99ecc82a530460df03733761d1de4cd722c183fd8ec"
     },
     {
       "path": "figures/fig1_1319279645410447744_pm_snap_and_mass.png",
