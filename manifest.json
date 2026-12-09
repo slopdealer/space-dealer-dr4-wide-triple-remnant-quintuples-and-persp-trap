@@ -4,13 +4,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 4950,
-      "sha256": "42dd0b6413bb56f57e29327838f5efdeccbb0ee8baf38691d09fc9b18c35c649"
+      "bytes": 4914,
+      "sha256": "852e6bb511893dcfbf296e3a6cb3c565bdb62ccd47faf3328549049f7e70e521"
     },
     {
       "path": "CITATION.cff",
-      "bytes": 896,
-      "sha256": "8e00c739c452e512759ba9be63a897bac50add151b5206e7ce024f59463cddf3"
+      "bytes": 883,
+      "sha256": "294a41f86f9c5b2beb9ccde2070a0ac30faa7f637ac89dbec227eaa6782f441b"
     },
     {
       "path": "figures/fig1_1319279645410447744_pm_snap_and_mass.png",
@@ -34,38 +34,38 @@
     },
     {
       "path": "LICENSE",
-      "bytes": 1137,
-      "sha256": "9c338479c4bfb7c9fe5cdd569fc7e3818925b00e4d4d066cb7931078d49778ae"
+      "bytes": 1116,
+      "sha256": "3ebf0736f31d4e9702b138556c48dc7a94b88669348c05b18533f096dbdf24b4"
     },
     {
       "path": "README.md",
-      "bytes": 7976,
-      "sha256": "bbabc98502b1df9424c04eb3091f77ec97d73dacd2e2302eb358c1eacfc515d0"
+      "bytes": 8908,
+      "sha256": "8c96a595280bd1e32e8a56d4dc39c619e8a8fd7495904c22b6ee92fef6cb1c45"
     },
     {
       "path": "tables/track1_dark_compact_remnants.csv",
-      "bytes": 2044,
-      "sha256": "d5f5d7c25c8ce49dac4b242e6a5b2f605199bfee50a56c69cae599cb7ab42bc4"
+      "bytes": 2036,
+      "sha256": "a9cb9b2f6e3219f7768c32b10ec930c8f085bd2709a95e3adba8d21b8a98f43a"
     },
     {
       "path": "tables/track2_hierarchical_quintuples.csv",
-      "bytes": 2095,
-      "sha256": "8a9bea16e4a8ab979825449b6c9c8d625aed0a320874e1b732a9ee0ee9ba1203"
+      "bytes": 2087,
+      "sha256": "b0f0c131903d58c1340f9aaf2201de71f5de50c88b524a4d2efc59c0b7a70f3b"
     },
     {
       "path": "tables/track3_perspective_accel_audit.csv",
-      "bytes": 635,
-      "sha256": "e48fda1d4b2958c6fbcafa6ca750767d6f26938cbf836edc6ebc657c9f224cf2"
+      "bytes": 632,
+      "sha256": "9da05a44dea5430b5b16ab154820f48074c47c5d35b9a730856ee8ac74bfb37c"
     },
     {
       "path": "tables/track4_ellipsoidal_and_dippers.csv",
-      "bytes": 1848,
-      "sha256": "1018727291f8becf16974fd2477d06191d14c5e0d86643a2375af12437a2530d"
+      "bytes": 1838,
+      "sha256": "e7d0fd580224bfc9c65ccc6e921628537f44622d298b5ab7fc98b655512556ea"
     },
     {
       "path": "verify_as047.py",
-      "bytes": 7270,
-      "sha256": "333f142a031a6b4c229aee080d5c760dbef8ec8ad1eaaed5a7a03725497778f9"
+      "bytes": 7733,
+      "sha256": "7cbafa9cf5e1821925f0f0f6b410b0cfa2f859aa3941948a45c4a1021aa102aa"
     }
   ]
 }

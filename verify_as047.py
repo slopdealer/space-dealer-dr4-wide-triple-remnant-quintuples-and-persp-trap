@@ -20,7 +20,7 @@ ESA = "https://gea.esac.esa.int/tap-server/tap/sync"
 SIMBAD = "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync"
 
 
-def tap(url: str, adql: str, timeout: int = 60):
+def _tap_once(url: str, adql: str, timeout: int = 60):
     data = urllib.parse.urlencode(
         {"REQUEST": "doQuery", "LANG": "ADQL", "FORMAT": "json", "QUERY": adql}
     ).encode("utf-8")
@@ -28,6 +28,20 @@ def tap(url: str, adql: str, timeout: int = 60):
     payload = json.loads(urllib.request.urlopen(req, timeout=timeout).read().decode("utf-8"))
     cols = [c["name"] for c in payload["metadata"]]
     return [dict(zip(cols, r)) for r in payload["data"]]
+
+SIMBAD_MIRRORS = [SIMBAD, "https://simbad.idia.ac.za/simbad/sim-tap/sync"]
+
+
+def tap(url: str, adql: str, timeout: int = 60):
+    """Query a TAP service. SIMBAD queries fall back to a mirror when the first host does not answer."""
+    urls = SIMBAD_MIRRORS if url == SIMBAD else [url]
+    last = None
+    for i, u in enumerate(urls):
+        try:
+            return _tap_once(u, adql, min(timeout, 20) if (len(urls) > 1 and i == 0) else timeout)
+        except Exception as exc:  # network failure: try the next mirror
+            last = exc
+    raise last
 
 
 def solve_m2(a0_mas: float, plx_mas: float, period_d: float, m1: float) -> float:
