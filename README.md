@@ -8,6 +8,8 @@
 
 ---
 
+> **Correction notice (9 December 2026).** 2 cross-references to earlier studies are added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged, and the archived Zenodo record predates this notice.
+
 ## Executive Summary
 
 This archive packages four independently audited all-sky Gaia DR4 discovery and pipeline-vetting tracks, enforcing zero overlap against the Space Dealer AS-001 through AS-046 registry and `gaiadr4.bh_two_body_orbit`, plus explicit positive controls and documented killed leads:
@@ -51,3 +53,12 @@ This archive packages four independently audited all-sky Gaia DR4 discovery and 
 
 ![Track 1: Proper-Motion Snap and Anchored Mass](figures/fig1_1319279645410447744_pm_snap_and_mass.png)
 ![Track 3: EGGR 199 Perspective-Acceleration Kill](figures/fig2_eggr199_perspective_accel_kill.png)
+
+## Correction notice (9 December 2026)
+
+2 objects presented in this study were also reported in an earlier study of this programme. The text, tables and figures of this release are otherwise unchanged from the original publication. Machine-readable copy: `tables/prior_identifications_20261209.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+Objects also reported in an earlier study of this programme:
+
+- `1319279645410447744`: first reported in AS-006 (https://slopdealer.com/research/papers/as-006/).
+- `1711005951573009792`: first reported in AS-012 (https://slopdealer.com/research/papers/as-012/).
