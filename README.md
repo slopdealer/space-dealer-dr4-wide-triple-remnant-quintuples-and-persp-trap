@@ -12,6 +12,8 @@
 
 > **Correction notice (9 December 2026).** 2 cross-references to earlier studies are added. See the [notice at the end of this file](#correction-notice-9-december-2026) and `tables/prior_identifications_20261209.csv`. The text, tables and figures of this release are otherwise unchanged. Archived versions before 1.1.0 predate this notice.
 
+> **Catalogue audit notice (11 December 2026).** 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged. See the [notice in this file](#catalogue-audit-notice-11-december-2026) and `tables/catalogue_audit_20261211.csv`. The archived versions before this one predate the notice.
+
 ## Executive Summary
 
 This archive packages four independently audited all-sky Gaia DR4 discovery and pipeline-vetting tracks, enforcing zero overlap against the Space Dealer AS-001 through AS-046 registry and `gaiadr4.bh_two_body_orbit`, plus explicit positive controls and documented killed leads:
@@ -64,6 +66,16 @@ Objects also reported in an earlier study of this programme:
 
 - `1319279645410447744`: first reported in AS-006 (https://slopdealer.com/research/papers/as-006/).
 - `1711005951573009792`: first reported in AS-012 (https://slopdealer.com/research/papers/as-012/).
+
+## Catalogue audit notice (11 December 2026)
+
+Every published object was checked again against SIMBAD, the Gaia DR3 variability, classification and orbit tables, AAVSO VSX, ASAS-SN, the ZTF and ATLAS variable catalogues, the Multiple Star Catalog, the Washington Double Star Catalog, SB9, Milliquas, the Kepler and TESS eclipsing-binary catalogues, a position sweep of recent VizieR catalogues and Zenodo. 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged.
+
+Machine-readable copy: `tables/catalogue_audit_20261211.csv`. The corrected object catalogue is at https://slopdealer.com/research/catalog/.
+
+| Gaia DR4 source ID | Name in this study | Status | What the catalogues show |
+| --- | --- | --- | --- |
+| `2561692802287359616` | Gaia DR4 2561692802287359616 | Not in the site catalogue | Listed in AAVSO VSX as a rotational variable. The multiplicity result is unaffected. |
 
 ## Acknowledgements
 

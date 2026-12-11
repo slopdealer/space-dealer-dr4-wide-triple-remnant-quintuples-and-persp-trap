@@ -1,7 +1,7 @@
 {
   "title": "A Gaia DR4 Dark Companion of About 2.1 Solar Masses in a Wide Multiple, Candidate High-Order Multiples, and a Perspective-Acceleration Test (AS-047)",
   "upload_type": "dataset",
-  "description": "Gaia DR4 1319279645410447744, a K dwarf with a 6.9-arcsec wide partner, has a 24.9-sigma astrometric orbit with an unseen companion of about 2.1 solar masses (1.87 to 2.47 in Gaia's mass table), a candidate neutron star, light black hole or double white dwarf already reported by Paliwal (2026) and in AS-006. A search of Gaia DR4 multiple-star orbits finds four candidate five-star systems absent from the Washington Double Star catalogue, though their close pairs may be affected by image blending. The alignment of the white-dwarf planet candidate EGGR 199 with its proper motion fits perspective acceleration, but the signal would need an implausibly large radial velocity, so the planet claim is questioned, not refuted. Version 1.1.0 (2026-12-09) carries the revised title and summary and a correction notice with cross-references to earlier work. It supersedes version 1.0.0. Full paper: https://slopdealer.com/research/papers/as-047/",
+  "description": "Gaia DR4 1319279645410447744, a K dwarf with a 6.9-arcsec wide partner, has a 24.9-sigma astrometric orbit with an unseen companion of about 2.1 solar masses (1.87 to 2.47 in Gaia's mass table), a candidate neutron star, light black hole or double white dwarf already reported by Paliwal (2026) and in AS-006. A search of Gaia DR4 multiple-star orbits finds four candidate five-star systems absent from the Washington Double Star catalogue, though their close pairs may be affected by image blending. The alignment of the white-dwarf planet candidate EGGR 199 with its proper motion fits perspective acceleration, but the signal would need an implausibly large radial velocity, so the planet claim is questioned, not refuted. Version 1.2.0 (2026-12-11) adds a catalogue audit notice: 1 object gets a correction or a credit to earlier catalogue entries, with its status unchanged. It supersedes version 1.1.0. Full paper: https://slopdealer.com/research/papers/as-047/",
   "creators": [
     {
       "name": "Russell, Sean",
@@ -33,5 +33,5 @@
       "scheme": "url"
     }
   ],
-  "publication_date": "2026-12-09"
+  "publication_date": "2026-12-11"
 }
