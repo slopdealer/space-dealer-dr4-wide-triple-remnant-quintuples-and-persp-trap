@@ -4,13 +4,13 @@
   "files": [
     {
       "path": ".zenodo.json",
-      "bytes": 1927,
-      "sha256": "d2fe88e15ade6cfac605c535c471601b6ad3230a897419cf47193906f2b0eee0"
+      "bytes": 1877,
+      "sha256": "60938f9d660f9120df9f4b4b1c2626977f3a9b3269432abfabe2392ef98d77b3"
     },
     {
       "path": "CITATION.cff",
       "bytes": 749,
-      "sha256": "5cba048dd20519ec6f64d0b8a993bd0c7bb2d90444d0541729b2e5fbe41d08f5"
+      "sha256": "3919d0140169693a638ba441a56fdf986f5418c37f84eea633b9733062c35a15"
     },
     {
       "path": "figures/fig1_1319279645410447744_pm_snap_and_mass.png",
@@ -66,6 +66,11 @@
       "path": "verify_as047.py",
       "bytes": 7733,
       "sha256": "7cbafa9cf5e1821925f0f0f6b410b0cfa2f859aa3941948a45c4a1021aa102aa"
+    },
+    {
+      "path": "tables/catalogue_audit_20261211.csv",
+      "bytes": 249,
+      "sha256": "211949a93c01b7206564b8ec6a35c2eaede0768e68fa9d74f7a2130364e0fe0b"
     }
   ]
 }
